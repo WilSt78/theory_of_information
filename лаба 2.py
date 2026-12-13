@@ -1,10 +1,12 @@
-
+from pathlib import Path
 import sqlite3
 import hashlib
 from collections import Counter
 
-INPUT_FILE = "result.txt"
-DATABASE = "markov.db"
+BASE_DIR = Path(__file__).resolve().parent
+
+INPUT_FILE = BASE_DIR / "result.txt"
+DATABASE = BASE_DIR / "markov.db"
 
 MAX_ORDER = 13
 BATCH_SIZE = 1_000_000
